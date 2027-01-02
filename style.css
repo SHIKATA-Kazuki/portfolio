@@ -113,35 +113,34 @@ h2{
     font-size: 15px;
 }
 
-.introduce iframe{
+/* .introduce iframe{
     max-width: 100%;
-    margin: auto auto 0;     /* 説明文の長さが違っても下でそろう */
+    margin: auto auto 0;    
     border: none;
     border-radius: 8px;
     background-color: var(--back);
-}
+} */
 
 
 
 .preview{
     --scale: 0.6;            /* 縮小率：小さくするほど広い範囲が見える */
-    width: 100%;
+    width: 100%;             /* 100%にすれば中央になる */
     height: 420px;           /* カードに見える高さ */
-    margin-top: auto;        /* 説明文の長さが違っても下でそろう */
+    margin: auto auto 0;     /* 左右は中央、上は余白で下にそろえる */
     overflow: hidden;
     border-radius: 8px;
+    background-color: var(--back);
 }
 
 .forPC{
-    width: 530px;
-    /* height: 800px; */
+    --scale: 0.36;           /* scaleを通常より小さく。約890pxの画面として表示 */
+    height: 252px;
 }
 
 
 .preview iframe{
     display: block;
-    /* display: grid; */
-    place-items: center;
     width: calc(100% / var(--scale));
     height: calc(100% / var(--scale));
     border: none;
