@@ -222,12 +222,14 @@ h2{
     .main > .self-introduction{
         flex-basis: 100%;    /* 必ず下の段に置く */
     }
-    .profile-image{
-        margin: 0 auto;
-    }
     .profile-image img{
         position: static;
         height: auto;
+    }
+    .profile-image{
+        width: 100%;
+        max-width: 100%;     /* 400px から変更 */
+        margin: 0 auto;
     }
 }
 
