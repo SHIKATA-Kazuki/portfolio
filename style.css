@@ -198,19 +198,37 @@ h2{
 }
 
 .profile-image{
-    width: 344px;
-    max-width: 100%;
+    width: 45%;              /* 写真の幅：大きくすると文章の幅が狭くなる */
     margin-left: 10px;
+    justify-content: center;
 }
 
 .profile-image img{
+    display: block;
+    width: 100%;
+    height: auto;            /* 元の比率のまま。切り取らない */
     border-radius: 16px;
 }
 
-.self-introduction{
-    width: calc(100% - 344px - 80px);
-    /* max-width: 100%; */
-    min-width: 50%;
+.main > .self-introduction{
+    flex: 1 1 0;             /* 写真の横の、残りの幅に収める */
+    min-width: 0;
+    justify-content: center; /* 文章を写真の上下中央に置く */
+    font-size: 15px;         /* 文字の大きさ */
+}
+
+/* 縦に並ぶ画面幅（スマホなど）では、画像を元の比率で表示 */
+@media (max-width: 810px){
+    .main > .self-introduction{
+        flex-basis: 100%;    /* 必ず下の段に置く */
+    }
+    .profile-image{
+        margin: 0 auto;
+    }
+    .profile-image img{
+        position: static;
+        height: auto;
+    }
 }
 
 /* ---------- contact 用 ---------- */
@@ -230,12 +248,9 @@ h2{
     background-color: #515f70;
 }
 
-.sns{
-    /* width: 100%;
-    max-width: 1112px;
-    margin: 0 auto 64px;
-    padding: 0 16px; */
-    display: flex;
+.main > .sns{                /* .main > div の column に負けないように書く */
+    width: 100%;
+    flex-direction: row;     /* 横並びに戻す */
     flex-wrap: wrap;         /* 画面が狭いと自動で折り返す */
     justify-content: center;
     gap: 24px;
