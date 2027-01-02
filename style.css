@@ -219,9 +219,6 @@ h2{
 
 /* 縦に並ぶ画面幅（スマホなど）では、画像を元の比率で表示 */
 @media (max-width: 810px){
-    .main > .self-introduction{
-        flex-basis: 100%;    /* 必ず下の段に置く */
-    }
     .profile-image img{
         position: static;
         height: auto;
@@ -230,6 +227,9 @@ h2{
         width: 100%;
         max-width: 100%;     /* 400px から変更 */
         margin: 0 auto;
+    }
+    .main > .self-introduction{
+        flex-basis: 100%;    /* 必ず下の段に置く */
     }
 }
 
