@@ -92,6 +92,10 @@ h2{
     gap: 24px;
 }
 
+.shadow{
+    box-shadow: 2px 4px 16px 16px rgba(31, 65, 92, 0.12);
+}
+
 .introduce > div{
     width: 344px;
     max-width: 100%;
@@ -103,14 +107,20 @@ h2{
     box-shadow: 0 4px 16px rgba(31, 65, 92, 0.12);
 }
 
-.introduce h2{
+#name{
+    color: var(--main);
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.h2{
     margin: 0;
     font-size: 20px;
 }
 
-.introduce p{
+.introduce span{
     margin: 12px 8px 20px;
-    font-size: 15px;
+    font-size: 20px;
 }
 
 /* .introduce iframe{
@@ -165,16 +175,94 @@ h2{
     color: white;
 }
 
-/* ---------- about / contact 用 ---------- */
-main{
-    width: calc(100% - 32px);
-    max-width: 1080px;
+/* ---------- about 用 ---------- */
+.main{
+    width: 100%;
+    max-width: 1112px;
     margin: 0 auto 64px;
-    padding: 24px;
+    padding: 0 16px;
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: wrap;         /* 画面が狭いと自動で折り返す */
+    /* justify-content: center; */
     gap: 24px;
     background-color: white;
+    padding: 24px 12px 20px;
+    box-shadow: 0 4px 16px rgba(31, 65, 92, 0.12);
+    border-radius: 16px;
+}
+
+.main > div{
+    display: flex;
+    flex-direction: column;
+    border-radius: 16px;
+}
+
+.profile-image{
+    width: 344px;
+    max-width: 100%;
+    margin-left: 10px;
+}
+
+.profile-image img{
+    border-radius: 16px;
+}
+
+.self-introduction{
+    width: calc(100% - 344px - 80px);
+    /* max-width: 100%; */
+    min-width: 50%;
+}
+
+/* ---------- contact 用 ---------- */
+
+.message{
+    text-align: center;
+    width: 100%;
+}
+
+.message::after{
+    content: "";
+    display: block;
+    width: 300px;
+    height: 1px;
+    margin: 6px auto 0;
+    border-radius: 3px;
+    background-color: #515f70;
+}
+
+.sns{
+    /* width: 100%;
+    max-width: 1112px;
+    margin: 0 auto 64px;
+    padding: 0 16px; */
+    display: flex;
+    flex-wrap: wrap;         /* 画面が狭いと自動で折り返す */
+    justify-content: center;
+    gap: 24px;
+}
+
+.sns > div{
+    width: 344px;
+    max-width: 100%;
+    padding: 24px 12px 20px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 16px;
+}
+
+.account{
+    display: flex;
+    justify-content: center;
+}
+
+.account-name{
+    font-weight: bold;
+    color: var(--main);
+    font-size: 20px;
+    /* margin: 8px; */
+}
+.sns img{
+    width: 200px;
     border-radius: 16px;
 }
 
